@@ -5,3 +5,4 @@ datasets
 requests
 pillow
 fpdf2
+rapidfuzz
